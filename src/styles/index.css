@@ -1,0 +1,61 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff9f1;
+  --color-blush: #fff5f7;
+  --color-pink-soft: #f9dde7;
+  --color-pink-muted: #eab8c9;
+  --color-rose: #c77b98;
+  --color-rose-dark: #a75d7b;
+  --color-text: #49333f;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #49333f;
+  background: #fff5f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #eab8c9;
+  color: #49333f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
