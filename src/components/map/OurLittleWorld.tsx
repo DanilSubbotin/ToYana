@@ -68,7 +68,7 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                         <span className="ml-2 text-rose">♡</span>
                     </h1>
 
-                    <p className="mx-auto mt-4 max-w-md font-body text-sm leading-7 text-text/60">
+                    <p className="mx-auto mt-4 max-w-md font-jost text-sm leading-7 text-text/60">
                         Карта наших местечек, которые становятся частью нашей истории.
                     </p>
                 </motion.header>
@@ -246,7 +246,7 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                     </p>
 
                     <Button onClick={onContinue}>
-                        Continue our story ♡
+                        <span className='font-jost'>Продолжай ♡</span>
                     </Button>
                 </div>
             </div>

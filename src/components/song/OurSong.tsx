@@ -10,7 +10,7 @@ import {
     SkipForward,
     Disc3,
 } from 'lucide-react'
-import { songs } from './songs'
+import { songs } from '../../data/songs'
 
 interface OurSongProps {
     onNext: () => void
@@ -167,9 +167,8 @@ export default function OurSong({ onNext }: OurSongProps) {
                         {currentSong.artist}
                     </p>
 
-                    <p className="mx-auto mt-6 max-w-xs text-sm leading-7 text-[#D6C5CE]">
-                        Some songs just feel different.
-                        These will always remind me of us. ♡
+                    <p className="font-jost mx-auto mt-6 max-w-xs text-sm text-[#D6C5CE]">
+                        Некоторые песни ощущаются как-то иначе. Они всегда будут напоминать мне о нас. ♡
                     </p>
 
                     <div className="mt-8">
@@ -283,9 +282,9 @@ export default function OurSong({ onNext }: OurSongProps) {
 
                     <button
                         onClick={onNext}
-                        className="mt-12 rounded-full border border-[#C77B98]/50 px-7 py-3 text-sm text-[#EAB8C9] transition hover:bg-[#C77B98]/10"
+                        className="mt-12 rounded-full border border-rose/50 px-7 py-3 text-sm text-pink-muted transition hover:bg-rose/10"
                     >
-                        One last surprise →
+                        <span className='font-jost'>И...последнее на сегодня →</span>
                     </button>
                 </motion.div>
             </div>

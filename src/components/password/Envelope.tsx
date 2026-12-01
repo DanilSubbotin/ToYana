@@ -27,7 +27,7 @@ export function Envelope({ isOpen }: EnvelopeProps) {
                 transition={{ duration: 0.8, ease: 'easeOut' }}
             >
                 <span className="font-script text-3xl text-rose">
-                    For Yana ♡
+                    For you ♡
                 </span>
             </motion.div>
 

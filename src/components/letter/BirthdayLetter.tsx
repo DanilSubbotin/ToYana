@@ -49,8 +49,8 @@ export function BirthdayLetter({ onContinue }: BirthdayLetterProps) {
                         A little letter from the heart
                     </motion.p>
 
-                    <div className="space-y-5 font-body text-sm leading-8 text-text/90 sm:text-base sm:leading-9">
-                        <p className="font-display text-2xl italic text-rose-dark sm:text-3xl">
+                    <div className="space-y-5 font-jost text-sm leading-8 text-text/90 sm:text-base sm:leading-9">
+                        <p className="font-display text-center text-2xl italic text-rose-dark sm:text-3xl">
                             С совершеннолетием, моя любимая бэйба!
                         </p>
 
@@ -115,7 +115,7 @@ export function BirthdayLetter({ onContinue }: BirthdayLetterProps) {
                 className="absolute bottom-5 left-0 right-0 flex justify-center px-4"
             >
                 <Button onClick={onContinue}>
-                    Continue our story ♡
+                    <span className='font-jost'>Продолжим нашу историю ♡</span>
                 </Button>
             </motion.div>
         </main>

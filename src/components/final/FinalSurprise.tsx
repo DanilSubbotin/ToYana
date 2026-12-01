@@ -80,8 +80,8 @@ export default function FinalSurprise() {
                                 </span>
                             </motion.button>
 
-                            <p className="mt-8 text-sm text-[#A75D7B]/70">
-                                A little message made just for you
+                            <p className="mt-8 text-sm text-rose-dark/70 font-jost">
+                                Небольшое сообщение специально для тебя
                             </p>
                         </motion.div>
                     ) : (

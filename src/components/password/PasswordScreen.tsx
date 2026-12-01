@@ -59,14 +59,13 @@ export function PasswordScreen({ onSuccess }: PasswordScreenProps) {
                             </span>
 
                             <h1 className="font-display text-4xl font-medium text-text sm:text-5xl">
-                                A little surprise
+                                Небольшой сюрприз
                                 <br />
                                 <span className="italic text-rose">for you...</span>
                             </h1>
 
-                            <p className="max-w-xs text-sm leading-6 text-text/60">
-                                Some things are worth remembering.
-                                Enter our special date to discover yours.
+                            <p className="font-jost max-w-xs text-sm leading-6 text-text/60">
+                                Введи нашу главную дату, чтобы узнать, что будет дальше.
                             </p>
                         </motion.div>
                     ) : (
@@ -105,9 +104,9 @@ export function PasswordScreen({ onSuccess }: PasswordScreenProps) {
                                     initial={{ opacity: 0, y: -8 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     exit={{ opacity: 0 }}
-                                    className="text-sm text-rose-dark"
+                                    className="text-sm text-rose-dark font-jost"
                                 >
-                                    Hmm... try our special day again 💗
+                                    Неправильная дата, малышка, попробуй еще раз 💗
                                 </motion.p>
                             )}
                         </AnimatePresence>
@@ -119,7 +118,7 @@ export function PasswordScreen({ onSuccess }: PasswordScreenProps) {
                     animate={{ opacity: [0.4, 0.8, 0.4] }}
                     transition={{ duration: 3, repeat: Infinity }}
                 >
-                    JUST FOR YOU, YANA ♡
+                    JUST FOR YOU, BABE ♡
                 </motion.p>
             </div>
         </motion.main>

@@ -70,13 +70,13 @@ export function MemoryGallery({ onContinue }: MemoryGalleryProps) {
                     </p>
 
                     <h1 className="font-display text-5xl italic text-text sm:text-6xl">
-                        Our little memories
+                        Наши маленькие воспоминания
                         <span className="ml-2 text-rose">♡</span>
                     </h1>
 
-                    <p className="mx-auto mt-4 max-w-md font-body text-sm leading-7 text-text/60">
-                        A collection of moments, smiles, silly videos and memories
-                        that mean the world to me.
+                    <p className="mx-auto mt-4 max-w-md font-jost text-sm text-text/60">
+                        Коллекция моментов, улыбок, забавных видео и воспоминаний,
+                        которые для меня — целый мир.
                     </p>
                 </motion.div>
 
@@ -186,12 +186,12 @@ export function MemoryGallery({ onContinue }: MemoryGalleryProps) {
                 <div className="mt-16 text-center">
                     <Sparkles className="mx-auto mb-4 text-rose" size={22} />
                     <p className="font-display text-2xl italic text-rose-dark">
-                        And this is only the beginning...
+                        И это ведь только начало...
                     </p>
 
                     <div className="mt-8">
                         <Button onClick={onContinue}>
-                            Discover our little world ♡
+                            <span className='font-jost'>Открой наш маленький мир ♡</span>
                         </Button>
                     </div>
                 </div>
@@ -263,7 +263,7 @@ export function MemoryGallery({ onContinue }: MemoryGalleryProps) {
                                 <video
                                     key={activeMemory.src}
                                     src={`${import.meta.env.BASE_URL}${activeMemory.src}`}
-                                    poster={activeMemory.cover || undefined}
+                                    poster={`${import.meta.env.BASE_URL}${activeMemory.cover}` || undefined}
                                     controls
                                     autoPlay
                                     playsInline

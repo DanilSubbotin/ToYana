@@ -76,7 +76,7 @@ export function PasswordInput({
           disabled:cursor-not-allowed disabled:opacity-50
         "
             >
-                Unlock my gift ♡
+                Unlock your gift ♡
             </button>
         </motion.form>
     )

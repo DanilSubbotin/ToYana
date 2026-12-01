@@ -1,5 +1,4 @@
-
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
   --color-cream: #fff9f1;
@@ -10,13 +9,14 @@
   --color-rose-dark: #a75d7b;
   --color-text: #49333f;
 
-  --font-display: "Cormorant Garamond", serif;
-  --font-body: "DM Sans", sans-serif;
-  --font-script: "Great Vibes", cursive;
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-jost: 'Jost', sans-serif;
 }
 
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: 'DM Sans', sans-serif;
   color: #49333f;
   background: #fff5f7;
   font-synthesis: none;

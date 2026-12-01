@@ -37,7 +37,7 @@ export function BirthdayIntro({ onContinue }: BirthdayIntroProps) {
             className="
         relative flex min-h-svh flex-col
         items-center justify-center overflow-hidden
-        bg-[radial-gradient(ellipse_at_top,_#FFF5F7_0%,_#FFF9F1_75%)]
+        bg-[radial-gradient(ellipse_at_top,#FFF5F7_0%,#FFF9F1_75%)]
         px-5 py-16 text-center
       "
         >
@@ -93,12 +93,12 @@ export function BirthdayIntro({ onContinue }: BirthdayIntroProps) {
                     transition={{ duration: 0.8, delay: 4.3 }}
                     className="mt-10 flex flex-col items-center gap-6"
                 >
-                    <p className="max-w-xs font-body text-sm leading-7 text-text/70 sm:text-base">
-                        Today, this little world is all about you.
+                    <p className="max-w-xs font-jost text-sm leading-7 text-text/70 sm:text-base">
+                        Сегодня, этот маленький подарок только для тебя.
                     </p>
 
                     <Button onClick={onContinue}>
-                        Open your birthday letter
+                        <span className='font-jost'>Открой праздничное письмо</span>
                         <span className="ml-2" aria-hidden="true">♡</span>
                     </Button>
                 </motion.div>
