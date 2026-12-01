@@ -45,7 +45,7 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
             Number.isFinite(place.longitude),
     )
 
-    const selected = places.find((place) => place.id === selectedPlace)
+    // const selected = places.find((place) => place.id === selectedPlace)
 
     return (
         <main className="min-h-screen overflow-hidden bg-blush px-4 py-16 sm:px-8">
@@ -64,12 +64,12 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                     </p>
 
                     <h1 className="font-display text-5xl italic text-text sm:text-6xl">
-                        Our little world
+                        Наш маленький мир
                         <span className="ml-2 text-rose">♡</span>
                     </h1>
 
                     <p className="mx-auto mt-4 max-w-md font-body text-sm leading-7 text-text/60">
-                        A map of places that became a part of our story.
+                        Карта наших местечек, которые становятся частью нашей истории.
                     </p>
                 </motion.header>
 
@@ -112,23 +112,19 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                                     }}
                                 >
                                     <Popup>
-                                        <div className="min-w-32 text-center">
+                                        <div className="min-w-32 flex flex-col items-center">
                                             <p className="font-body text-[10px] uppercase tracking-widest text-rose">
                                                 A special place ♡
                                             </p>
                                             <h3 className="font-display text-xl italic text-text">
                                                 {place.name}
                                             </h3>
-                                            <p className="font-body text-sm text-text/70">
+                                            <p className="max-w-50 font-body text-sm text-text/70">
                                                 {place.description || 'A little memory waiting to be added.'}
                                             </p>
-                                            {place.image && (
-                                                <img
-                                                    src={place.image}
-                                                    alt={place.name}
-                                                    className="max-h-42 w-full rounded-lg object-cover"
-                                                />
-                                            )}
+                                            {place.date && <span className="mt-2 max-w-50 font-medium text-xs text-rose italic text-start self-start">
+                                                - {place.date}
+                                            </span>}
                                         </div>
                                     </Popup>
                                 </CircleMarker>
@@ -159,7 +155,7 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                     )}
                 </motion.section>
 
-                {/* Selected place */}
+                {/* Selected place
                 {selected && (
                     <motion.div
                         key={selected.id}
@@ -178,13 +174,13 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                         </p>
                         {selected.image && (
                             <img
-                                src={selected.image}
+                                src={`${import.meta.env.BASE_URL}${selected.image}`}
                                 alt={selected.name}
                                 className="mt-4 max-h-64 w-full rounded-lg object-cover"
                             />
                         )}
                     </motion.div>
-                )}
+                )} */}
 
                 {/* Place list */}
                 <section className="mt-12">
@@ -193,7 +189,7 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                             Little pieces of us
                         </p>
                         <h2 className="mt-2 font-display text-3xl italic text-text">
-                            Places in our story
+                            Места нашей небольшой истории
                         </h2>
                     </div>
 
@@ -246,7 +242,7 @@ export function OurLittleWorld({ onContinue }: OurLittleWorldProps) {
                     <Heart className="mx-auto mb-4 text-rose" size={22} fill="currentColor" />
 
                     <p className="mb-7 font-display text-2xl italic text-rose-dark">
-                        And there are so many places left to discover...
+                        Это еще только первые места, мы откроем с тобой много новых
                     </p>
 
                     <Button onClick={onContinue}>

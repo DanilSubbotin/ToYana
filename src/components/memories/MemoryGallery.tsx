@@ -123,14 +123,14 @@ export function MemoryGallery({ onContinue }: MemoryGalleryProps) {
                                     <div className="relative aspect-4/5 overflow-hidden bg-linear-to-br from-pink-soft via-cream to-[#EAB8C9]">
                                         {memory.type === 'photo' && memory.src ? (
                                             <img
-                                                src={memory.src}
+                                                src={`${import.meta.env.BASE_URL}${memory.src}`}
                                                 alt={memory.caption}
                                                 loading="lazy"
                                                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                                             />
                                         ) : memory.type === 'video' && memory.cover ? (
                                             <img
-                                                src={memory.cover}
+                                                src={`${import.meta.env.BASE_URL}${memory.cover}`}
                                                 alt={memory.caption}
                                                 loading="lazy"
                                                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -255,14 +255,14 @@ export function MemoryGallery({ onContinue }: MemoryGalleryProps) {
                         >
                             {activeMemory.type === 'photo' && activeMemory.src ? (
                                 <img
-                                    src={activeMemory.src}
+                                    src={`${import.meta.env.BASE_URL}${activeMemory.src}`}
                                     alt={activeMemory.caption}
                                     className="mx-auto max-h-[72vh] max-w-full rounded-sm object-contain shadow-2xl"
                                 />
                             ) : activeMemory.type === 'video' && activeMemory.src ? (
                                 <video
                                     key={activeMemory.src}
-                                    src={activeMemory.src}
+                                    src={`${import.meta.env.BASE_URL}${activeMemory.src}`}
                                     poster={activeMemory.cover || undefined}
                                     controls
                                     autoPlay

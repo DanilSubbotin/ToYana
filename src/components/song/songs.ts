@@ -36,4 +36,10 @@ export const songs: Song[] = [
     artist: 'The Neighbourhood',
     src: '/music/sweater_weather.mp3',
   },
+  {
+    id: 6,
+    title: 'Futile Devices',
+    artist: 'Sufjan Stevens',
+    src: '/music/futile_devices.mp3',
+  },
 ]

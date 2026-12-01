@@ -110,7 +110,7 @@ export default function OurSong({ onNext }: OurSongProps) {
         <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#171519] px-5 py-16 text-[#FFF5F7]">
             <audio
                 ref={audioRef}
-                src={currentSong.src}
+                src={`${import.meta.env.BASE_URL}${currentSong.src}`}
                 preload="metadata"
                 onTimeUpdate={(event) =>
                     setCurrentTime(event.currentTarget.currentTime)

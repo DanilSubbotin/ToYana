@@ -49,11 +49,6 @@ export function BirthdayLetter({ onContinue }: BirthdayLetterProps) {
                         A little letter from the heart
                     </motion.p>
 
-                    <h1 className="mb-8 text-center font-display text-4xl italic text-text sm:text-5xl">
-                        For my Yana
-                        <span className="ml-2 text-rose">♡</span>
-                    </h1>
-
                     <div className="space-y-5 font-body text-sm leading-8 text-text/90 sm:text-base sm:leading-9">
                         <p className="font-display text-2xl italic text-rose-dark sm:text-3xl">
                             С совершеннолетием, моя любимая бэйба!
@@ -61,7 +56,7 @@ export function BirthdayLetter({ onContinue }: BirthdayLetterProps) {
 
                         <p>
                             Я тебя очень-очень сильно люблю. Мы с тобой не так уж и долго
-                            вместе, но иногда такое чувство, будто знакомы уже целую вечность.
+                            вместе, но иногда такое чувство, будто знакомы уже очень давно.
                         </p>
 
                         <p>
@@ -75,8 +70,7 @@ export function BirthdayLetter({ onContinue }: BirthdayLetterProps) {
                         <p>
                             Я обожаю наши разговоры, то, как мы сплетничаем обо всех, угараем
                             с какой-нибудь ерунды и можем смеяться буквально над чем угодно.
-                            Мне нравится смешить тебя, видеть твою улыбку и знать, что мы
-                            можем быть собой рядом друг с другом.
+                            Мне нравится смешить тебя и видеть твою улыбку.
                         </p>
 
                         <p>
@@ -100,7 +94,7 @@ export function BirthdayLetter({ onContinue }: BirthdayLetterProps) {
 
                     <div className="text-center">
                         <p className="font-display text-2xl italic text-rose-dark sm:text-3xl">
-                            С днём рождения, моя Яна.
+                            С днём рождения, моя Янулька.
                         </p>
                         <p className="mt-2 font-display text-xl italic text-text">
                             Люблю тебя. ♡

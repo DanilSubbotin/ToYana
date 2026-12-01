@@ -108,7 +108,7 @@ export default function FinalSurprise() {
                             </p>
 
                             <h1 className="mb-8 font-display text-4xl italic sm:text-5xl">
-                                To my favorite person ♡
+                                Для любимой девочки ♡
                             </h1>
 
                             <div className="rounded-2xl border border-[#EAB8C9]/60 bg-white/70 p-6 text-left shadow-xl shadow-[#C77B98]/10 sm:p-9">
@@ -142,7 +142,7 @@ export default function FinalSurprise() {
                                 <div className="my-7 h-px bg-gradient-to-r from-transparent via-[#EAB8C9] to-transparent" />
 
                                 <p className="text-right font-display text-2xl italic text-[#A75D7B]">
-                                    С любовью, твой Данил Субботен.
+                                    Люблю тебя, твой Данил Субботен.
                                 </p>
                             </div>
 
